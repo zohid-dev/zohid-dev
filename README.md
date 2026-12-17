@@ -65,8 +65,8 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| **[store-pro-final](https://github.com/zoxidbek/store-pro-final)** | Online version of a store & inventory management system: products, checkout, stock tracking | React · TypeScript · Express · Render |
-| **[zohid_cyberstore](https://github.com/zoxidbek/zohid_cyberstore)** | E-commerce backend: auth & roles, cart, orders, payments, likes, reviews | NestJS · PostgreSQL · TypeORM · Docker |
+| **[store-pro-final](https://github.com/zohid-dev/store-pro-final)** | Online version of a store & inventory management system: products, checkout, stock tracking | React · TypeScript · Express · Render |
+| **[zohid_cyberstore](https://github.com/zohid-dev/zohid_cyberstore)** | E-commerce backend: auth & roles, cart, orders, payments, likes, reviews | NestJS · PostgreSQL · TypeORM · Docker |
 
 ### 🔒 Client work (private source)
 - **StorePro Sklad** — offline desktop inventory app (Electron + React + TS) with receipt printing
@@ -96,8 +96,8 @@
 
 ### 📊 GitHub stats
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zoxidbek&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zoxidbek&layout=compact&theme=github_dark&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zohid-dev&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zohid-dev&layout=compact&theme=github_dark&hide_border=true"/>
 </p>
 
 <p align="center"><i>Open to freelance work and collaboration — reach out via <a href="https://zohiddev.uz">zohiddev.uz</a> 🤝</i></p>
